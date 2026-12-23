@@ -110,7 +110,7 @@ func TestDecodeRoundTripBitIdentical(t *testing.T) {
 // TestDecodeGoldens decodes the committed encoder goldens, which are streams a
 // real jbig2dec confirmed lossless at the time they were written (see
 // TestEncoderGoldens). It is the one place the decoder is checked against bytes
-// this session's encoder did not produce, so an encoder and decoder that agreed
+// the current encoder did not produce, so an encoder and decoder that agreed
 // with each other but not with the standard would still fail here.
 func TestDecodeGoldens(t *testing.T) {
 	for name, want := range fixtureBitmaps() {
