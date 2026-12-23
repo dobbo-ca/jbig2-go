@@ -87,7 +87,7 @@ func g4PayloadBytes(t *testing.T, magick, tiffdump string, b *Bitmap) int {
 // TestBeatsCCITTG4OnCorpus is the byb-b2 compression acceptance criterion.
 //
 // Every fixture must beat G4 at all. The text page carries a much tighter bound
-// because it is the case that matters for Kleio and the case the design spec
+// because it is the case that matters for a caller and the case the design spec
 // makes a promise about. Measured while this plan was written, on the fixtures
 // below: text 14.10x (jbig2 870 B, G4 12268 B), empty 9.25x, full 3.00x,
 // border 2.44x, noise 2.11x.
